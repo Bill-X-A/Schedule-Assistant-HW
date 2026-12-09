@@ -4,4 +4,4 @@ pandas
 openpyxl
 ortools
 zhipuai
-sniff
+sniffio
